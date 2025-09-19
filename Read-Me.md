@@ -1,0 +1,4 @@
+Recipes – Full CRUD implementation allowing users to create, read, update, and delete recipes. Each recipe supports rich details including title, description, instructions, image, and a dynamic list of ingredients stored in JSON format.
+Grocery List – Integrated grocery management system where users can create and manage shopping lists, add ingredients directly from recipes, update quantities, mark items as purchased, and delete items or entire lists.
+Favourites – Personalized recipe collection feature enabling users to save their favorite recipes, revisit them easily, and organize their personal cooking journal within the app.
+Comments & Likes – Social engagement tools allowing users to comment on and like recipes, fostering interaction between users and enabling feedback, collaboration, and community-driven recipe discovery.
